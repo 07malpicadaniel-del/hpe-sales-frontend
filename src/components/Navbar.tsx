@@ -1,5 +1,5 @@
 import { useNavigate } from 'react-router-dom';
-import { LogOut, Menu, Server, User } from 'lucide-react';
+import { LogOut, Server, User } from 'lucide-react';
 
 export default function Navbar() {
   const navigate = useNavigate();
